@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Салон красоты — Регистрация</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Салон красоты</div>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="index.html">Вход</a>
+      <a href="register.html" class="active">Регистрация</a>
+    </nav>
+  </header>
+
+  <main class="page-center">
+    <div class="auth-card">
+      <h1>Регистрация</h1>
+      <form id="register-form" class="auth-form">
+        <div class="field">
+          <label for="full_name">ФИО</label>
+          <input type="text" id="full_name" placeholder="Иванова Мария Сергеевна" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" placeholder="8(999)123-45-67" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="example@mail.ru" required>
+        </div>
+
+        <div class="field">
+          <label for="reg-login">Логин</label>
+          <input type="text" id="reg-login" placeholder="Придумайте логин" required>
+        </div>
+
+        <div class="field">
+          <label for="reg-password">Пароль</label>
+          <input type="password" minlength="6" id="reg-password" placeholder="Минимум 6 символов" required>
+        </div>
+
+        <label class="checkbox-block">
+          <input type="checkbox" required>
+          <span>Согласен(на) с правилами обработки персональных данных</span>
+        </label>
+
+        <button type="submit" class="login-btn">Зарегистрироваться</button>
+      </form>
+
+      <p class="switch-link">
+        Уже есть аккаунт? <a href="index.html">Войти</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">© 2026 Салон красоты</footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

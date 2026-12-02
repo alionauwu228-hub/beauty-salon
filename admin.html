@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Салон красоты — Панель администратора</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Салон красоты</div>
+    <nav class="nav">
+      <a href="dashboard.html">Личный кабинет</a>
+      <a href="admin.html" class="active">Админ-панель</a>
+      <a href="index.html">Выйти</a>
+    </nav>
+  </header>
+
+  <main class="dashboard-container">
+    <section class="booking-card admin-banner">
+      <div class="welcome-box">
+        <h1>Панель администратора</h1>
+        <p>Управление записями клиентов: просмотр заявок и изменение их статуса.</p>
+      </div>
+
+      <div class="admin-filter-row">
+        <div class="field admin-filter-field">
+          <label for="status-filter">Фильтр по статусу</label>
+          <select id="status-filter">
+            <option value="all">Все заявки</option>
+            <option value="new">Новая</option>
+            <option value="confirmed">Подтверждена</option>
+            <option value="done">Выполнена</option>
+            <option value="cancelled">Отменена</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="table-card">
+      <h2>Все записи клиентов</h2>
+      <div class="table-wrap">
+        <table class="styled-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Клиент</th>
+              <th>Услуга</th>
+              <th>Дата и время</th>
+              <th>Оплата</th>
+              <th>Статус</th>
+              <th>Изменить статус</th>
+            </tr>
+          </thead>
+          <tbody id="admin-orders-body">
+            <tr data-status="new">
+              <td>1</td>
+              <td>Анна Смирнова</td>
+              <td>Стрижка женская — 2000 ₽</td>
+              <td>2026-12-10 14:00</td>
+              <td>Картой онлайн</td>
+              <td><span class="badge badge-new status-badge">Новая</span></td>
+              <td>
+                <select class="status-select" aria-label="Статус заявки 1">
+                  <option value="new" selected>Новая</option>
+                  <option value="confirmed">Подтверждена</option>
+                  <option value="done">Выполнена</option>
+                  <option value="cancelled">Отменена</option>
+                </select>
+              </td>
+            </tr>
+            <tr data-status="confirmed">
+              <td>2</td>
+              <td>Мария Соколова</td>
+              <td>Маникюр с покрытием — 1800 ₽</td>
+              <td>2026-12-05 15:30</td>
+              <td>СБП</td>
+              <td><span class="badge badge-confirmed status-badge">Подтверждена</span></td>
+              <td>
+                <select class="status-select" aria-label="Статус заявки 2">
+                  <option value="new">Новая</option>
+                  <option value="confirmed" selected>Подтверждена</option>
+                  <option value="done">Выполнена</option>
+                  <option value="cancelled">Отменена</option>
+                </select>
+              </td>
+            </tr>
+            <tr data-status="done">
+              <td>3</td>
+              <td>Елена Волкова</td>
+              <td>Окрашивание волос — 4500 ₽</td>
+              <td>2026-11-20 12:00</td>
+              <td>Наличными в салоне</td>
+              <td><span class="badge badge-done status-badge">Выполнена</span></td>
+              <td>
+                <select class="status-select" aria-label="Статус заявки 3">
+                  <option value="new">Новая</option>
+                  <option value="confirmed">Подтверждена</option>
+                  <option value="done" selected>Выполнена</option>
+                  <option value="cancelled">Отменена</option>
+                </select>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Салон красоты</footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

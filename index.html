@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Салон красоты — Вход</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Салон красоты</div>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="index.html" class="active">Вход</a>
+      <a href="register.html">Регистрация</a>
+    </nav>
+  </header>
+
+  <main class="page-center">
+    <div class="auth-card">
+      <h1>Вход</h1>
+      <form id="login-form" class="auth-form">
+        <div class="field">
+          <label for="login">Телефон или Email</label>
+          <input type="text" id="login" placeholder="Введите логин или email" required>
+        </div>
+
+        <div class="field">
+          <label for="password">Пароль</label>
+          <input type="password" id="password" placeholder="Введите пароль" required>
+        </div>
+
+        <label class="checkbox-block">
+          <input type="checkbox" required>
+          <span>Даю согласие на обработку персональных данных</span>
+        </label>
+
+        <button type="submit" class="login-btn">Войти</button>
+      </form>
+
+      <p class="switch-link">
+        Нет аккаунта? <a href="register.html">Регистрация</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">© 2026 Салон красоты</footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

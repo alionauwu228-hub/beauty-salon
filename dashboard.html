@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Салон красоты — Личный кабинет</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">Салон красоты</div>
+        <nav class="nav">
+            <a href="dashboard.html" class="active">Личный кабинет</a>
+            <a href="index.html">Выйти</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+        <section class="booking-card">
+            <div class="welcome-box">
+                <h1>Личный кабинет</h1>
+                <p id="welcome-text">Здравствуйте! Выберите услугу и удобное время для визита.</p>
+            </div>
+
+            <form id="booking-form" class="booking-form">
+                <div class="booking-grid">
+                    <div class="field">
+                        <label for="service">Услуга</label>
+                        <select id="service" required>
+                            <option value="" disabled selected>Выберите услугу</option>
+                            <option value="Стрижка женская — 2000 ₽">Стрижка женская — 2000 ₽</option>
+                            <option value="Маникюр с покрытием — 1800 ₽">Маникюр с покрытием — 1800 ₽</option>
+                            <option value="Окрашивание волос — 4500 ₽">Окрашивание волос — 4500 ₽</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="visit-date">Дата и время</label>
+                        <input type="datetime-local" id="visit-date" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="payment">Способ оплаты</label>
+                        <select id="payment" required>
+                            <option value="" disabled selected>Выберите способ оплаты</option>
+                            <option value="Картой онлайн">Картой онлайн</option>
+                            <option value="СБП">СБП</option>
+                            <option value="Наличными в салоне">Наличными в салоне</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="login-btn booking-btn">Записаться на услугу</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="table-card">
+            <h1>Мои записи</h1>
+            <div class="table-wrap">
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Услуга</th>
+                            <th>Дата и время</th>
+                            <th>Оплата</th>
+                            <th>Статус</th>
+                        </tr>
+                    </thead>
+                    <tbody id="client-orders-body">
+                        <tr>
+                            <td>1</td>
+                            <td>Маникюр с покрытием — 1800 ₽</td>
+                            <td>2026-12-05 15:30</td>
+                            <td>Картой онлайн</td>
+                            <td><span class="badge badge-confirmed">Подтверждена</span></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Стрижка женская — 2000 ₽</td>
+                            <td>2026-11-20 12:00</td>
+                            <td>СБП</td>
+                            <td><span class="badge badge-done">Выполнена</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">© 2026 Салон красоты</footer>
+
+    <div class="toast" id="toast"></div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
